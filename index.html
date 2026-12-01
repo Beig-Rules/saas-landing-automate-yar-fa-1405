@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اتومیت‌یار | اتوماسیون کارهای تکراری</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:1100px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+nav a{color:var(--fg);text-decoration:none;margin-right:1.5rem}
+.hero{padding:6rem 0 4rem;text-align:center}
+.hero h1{font-size:3.2rem;font-weight:700;margin-bottom:1rem}
+.hero p{font-size:1.25rem;color:var(--muted);max-width:650px;margin:0 auto 2rem}
+.btn{background:var(--accent);color:var(--bg);padding:1rem 2rem;text-decoration:none;border-radius:8px;font-weight:600;display:inline-block}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin:4rem 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.8rem}
+.section{margin:4rem 0;text-align:center}
+.section h2{font-size:2rem;margin-bottom:1rem}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid var(--border);margin-top:3rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>اتومیت‌یار</strong>
+<nav>
+<a href="#features">ویژگی‌ها</a>
+<a href="#pricing">قیمت</a>
+</nav>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>کارهای تکراری را خودکار کن</h1>
+<p>اتومیت‌یار به تیم‌های ایرانی کمک می‌کند تا ساعت‌ها در روز صرفه‌جویی کنند با اتوماسیون هوشمند</p>
+<a href="#" class="btn">شروع رایگان</a>
+</section>
+<section id="features" class="section">
+<h2>چرا اتومیت‌یار؟</h2>
+<div class="features">
+<div class="card"><h3>اتوماسیون بدون کد</h3><p>ساخت فلوهای کار با واجه کشیدنی</p></div>
+<div class="card"><h3>اتصال به ابزارهای ایرانی</h3><p>یکپارچه‌سازی با سرویس‌های محلی</p></div>
+<div class="card"><h3>داشبورد فارسی</h3><p>گزارش و نظارت کامل RTL</p></div>
+</div>
+</section>
+<section id="pricing" class="section">
+<h2>شروع رایگان</h2>
+<p style="color:var(--muted);margin-bottom:1.5rem">۱۴ روز آزمایش رایگان — بدون نیاز به کارت</p>
+<a href="#" class="btn">ثبت‌نام رایگان</a>
+</section>
+<footer>&copy; ۱۴۰۵ اتومیت‌یار</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
